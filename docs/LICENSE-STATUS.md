@@ -1,7 +1,9 @@
-# Ownership and distribution status
+# Source and component licenses
 
-Existing source license preserved: MIT (`LICENSE`).
+The original application source in this revision is licensed under the [Apache License, Version 2.0](../LICENSE). Separate notices continue to govern third party code, models, data, fonts and media.
 
-Existing MIT source license and Chart.js notice are retained. Downloaded upstream model cards are preserved only locally; model descriptors and license links are included.
+The bundled Chart.js notice is retained. Model descriptors and license links are listed in [LICENSES.md](../LICENSES.md).
 
-First-party ownership was explicitly confirmed by the owner for all discovered projects on 2026-10-10. This does not waive third-party licenses or HP trademarks. Branding is a demonstration context, not an assertion that this is a released HP product. Public visibility is not yet authorized.
+The [earlier MIT notice](legacy-license.md) is preserved for the prior Atlas source.
+
+References to HP products describe the demonstration environment. This license does not grant rights to HP trademarks or imply endorsement.
